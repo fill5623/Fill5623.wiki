@@ -1,1 +1,1 @@
-![Diagrams](https://drive.google.com/file/d/1k4VLL10pwtM2h2k6lPRjNTW43Ro7eYS8/view?usp=sharing)
+![Diagrams](https://imgur.com/aldWBqe)
