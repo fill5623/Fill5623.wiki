@@ -1,0 +1,1 @@
+![Diagrams](https://trello.com/1/cards/61333ca15866d38f18b6c4d4/attachments/615abc74c9ecd76238e3ed20/previews/615abc75c9ecd76238e3ed35/download/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%92%D0%98.png)
